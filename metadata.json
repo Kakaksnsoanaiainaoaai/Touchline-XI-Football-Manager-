@@ -1,0 +1,8 @@
+{
+  "name": "Touchline XI: Football Manager",
+  "description": "Game manajer sepak bola mobile-first yang terinspirasi dari pengalaman taktik cepat, manajemen skuad, bursa transfer, klasemen liga, dan simulasi laga langsung.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
